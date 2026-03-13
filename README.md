@@ -1,7 +1,7 @@
-# COMP 584 HW2
+# COMP 584 HW3
 
 GitHub Repository
-https://github.com/ArekJagh/comp584-hw2
+https://github.com/ArekJagh/comp-584-hw3-aj
 
 GitHub Pages Site
-https://arekjagh.github.io/comp584-hw2/
+https://arekjagh.github.io/comp-584-hw3-aj/
